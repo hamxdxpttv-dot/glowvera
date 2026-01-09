@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>GlowFlex™ LED Light Strips</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body { font-family: Arial, sans-serif; margin:0; background:#0f172a; color:white; }
+header { padding:40px 20px; text-align:center; background:linear-gradient(135deg,#6366f1,#22d3ee); }
+section { padding:40px 20px; max-width:900px; margin:auto; }
+.btn {
+  background:#22d3ee; color:#000; padding:15px 30px;
+  text-decoration:none; font-weight:bold; border-radius:8px;
+}
+.features { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:20px; }
+.card { background:#1e293b; padding:20px; border-radius:10px; }
+footer { text-align:center; padding:20px; font-size:14px; opacity:0.7; }
+.price { font-size:36px; color:#22d3ee; }
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>GlowFlex™ LED Light Strips</h1>
+  <p>Transform your room in seconds</p>
+  <a href="#buy" class="btn">Buy Now</a>
+</header>
+
+<section>
+  <h2>Why You’ll Love It</h2>
+  <div class="features">
+    <div class="card">🎮 Perfect for Gaming & Bedrooms</div>
+    <div class="card">📱 App & Remote Control</div>
+    <div class="card">🌈 16M+ Colors</div>
+    <div class="card">⚡ Easy Peel & Stick Install</div>
+  </div>
+</section>
+
+<section>
+  <h2>Limited Time Offer</h2>
+  <p class="price">$29.99</p>
+  <p>Free Worldwide Shipping</p>
+  <a id="buy" href="https://paypal.me/YOURPAYPAL" class="btn">Checkout Securely</a>
+</section>
+
+<footer>
+  © 2026 GlowFlex™. All Rights Reserved.
+</footer>
+
+</body>
+</html>
